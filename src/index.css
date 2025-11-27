@@ -1,0 +1,86 @@
+html body{
+    font-size: 12px;
+}
+.dlfex{
+    display: flex;
+}
+
+.dlfex-c{
+    display: flex;
+    align-items: center;
+}
+.dlfex-j-c{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.dflex-f-c{
+    display: flex;
+    flex-direction: column;
+}
+.dflex-f-j{
+    display: flex;
+    justify-content: center;
+}
+.dflex-j-s{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.dflex-s-b{
+    display: flex;
+    justify-content: space-between;
+}
+.dflex-j-e{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.dflex-f-w{
+    display: flex;
+    flex-wrap: wrap;
+}
+.dflex-j-l{
+    display: flex;
+    justify-content: left;
+}
+.t-center{
+    text-align: center;
+}
+.w-50{
+    width: 50%;
+}
+.font-15{
+    font-size: 15px;
+}
+
+
+.c-000{
+    color: #000;
+}
+.c-fff{
+    color: #fff;
+}
+.bg-c-000{
+    background-color: #000;
+}
+.bg-c-fff{
+    background-color: #fff;
+}
+.c-gay{
+    color: gray;
+    font-size: .32rem;
+}
+.c-red{
+    color: red;
+}
+.font-32em{
+    font-size: .32rem;
+}
+
+.border-r-gray{
+    border-right: 1px solid #cdd1df;
+}
+.van-re-overlay{
+    background-color: rgba(0,0,0,.3)!important;
+}
